@@ -225,6 +225,475 @@ footer.site .wrap{display:flex;justify-content:space-between;align-items:center;
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:70;width:56px;height:56px;border-radius:50%;background:var(--grad);display:grid;place-items:center;box-shadow:0 10px 34px rgba(232,115,10,.45);transition:transform .2s}
 .wa-float:hover{transform:scale(1.07)}
 .wa-float svg{width:27px;height:27px;fill:#1A0E02}
+
+/* =========================
+   RESPONSIVIDADE MOBILE
+   ========================= */
+
+/* Evita qualquer elemento criando rolagem horizontal */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 760px) {
+  body {
+    font-size: 16px;
+  }
+
+  .wrap {
+    width: min(100% - 32px, 1160px);
+  }
+
+  section {
+    padding: 64px 0;
+  }
+
+  /* NAV */
+  .nav-in {
+    height: 64px;
+  }
+
+  .logo {
+    gap: 7px;
+    font-size: 14px;
+    letter-spacing: .18em;
+  }
+
+  .logo img {
+    height: 21px;
+  }
+
+  .nav-cta {
+    font-size: 11.5px;
+    padding: 9px 13px;
+    white-space: nowrap;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: auto;
+    padding: 108px 0 58px;
+  }
+
+  .hero-in {
+    display: flex;
+    flex-direction: column;
+    gap: 42px;
+    align-items: stretch;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 11vw, 50px);
+    line-height: 1.08;
+    margin: 18px 0 16px;
+  }
+
+  .hero .sub {
+    max-width: none;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 26px;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .btn {
+    font-size: 15px;
+    padding: 14px 20px;
+  }
+
+  .hero-note {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .badge {
+    font-size: 11px;
+    padding: 6px 11px;
+    max-width: 100%;
+  }
+
+  /* MOCK DO CLAUDE */
+  .mock {
+    width: 100%;
+  }
+
+  .mock-win {
+    width: 100%;
+    border-radius: 14px;
+    transform: none;
+  }
+
+  .mock-body {
+    padding: 17px 13px;
+    gap: 11px;
+  }
+
+  .mock-bar {
+    padding: 11px 13px;
+  }
+
+  .mock-bar .tt {
+    margin-left: 6px;
+    font-size: 10.5px;
+  }
+
+  .mock-bar i {
+    width: 8px;
+    height: 8px;
+  }
+
+  .msg {
+    gap: 7px;
+    min-width: 0;
+  }
+
+  .msg .av {
+    width: 27px;
+    height: 27px;
+    border-radius: 7px;
+    font-size: 10px;
+  }
+
+  .msg .bub {
+    min-width: 0;
+    padding: 9px 11px;
+    font-size: 12px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+
+  .chip {
+    font-size: 9.5px;
+    padding: 3px 7px;
+  }
+
+  /* PROOF BAR */
+  .proofbar {
+    padding: 17px 0;
+  }
+
+  .proofbar .wrap {
+    gap: 14px 24px;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  /* TÍTULOS DE SEÇÃO */
+  .sec-head {
+    margin-bottom: 34px;
+  }
+
+  .sec-head h2 {
+    font-size: clamp(29px, 8.5vw, 38px);
+    margin: 12px 0 13px;
+  }
+
+  .sec-head p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: .25em;
+  }
+
+  /* BENTO */
+  .bento {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .cell {
+    padding: 24px 21px;
+  }
+
+  .cell.big {
+    grid-row: auto;
+    min-height: 250px;
+  }
+
+  .cell.big .num {
+    font-size: 66px;
+  }
+
+  .cell.big h3 {
+    font-size: 18px;
+  }
+
+  .cell.big p,
+  .cell p {
+    font-size: 14px;
+  }
+
+  /* DIAGONAL */
+  .diag {
+    height: 65px;
+  }
+
+  /* SPLIT */
+  .split {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .check-list {
+    gap: 13px;
+    margin-top: 22px;
+  }
+
+  .check-list li {
+    gap: 10px;
+    font-size: 14.5px;
+  }
+
+  .panel {
+    padding: 27px 22px;
+    border-radius: 16px;
+  }
+
+  .panel h3 {
+    font-size: 19px;
+    margin-bottom: 17px;
+  }
+
+  .fmt {
+    gap: 14px;
+  }
+
+  .fmt span {
+    font-size: 13.5px;
+  }
+
+  /* MÓDULOS */
+  .mod-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .mod {
+    padding: 24px 21px;
+  }
+
+  .mod h3 {
+    font-size: 17px;
+  }
+
+  .mod p {
+    font-size: 14px;
+  }
+
+  /* ETAPAS */
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .step {
+    padding: 26px 21px 23px;
+  }
+
+  .step p {
+    font-size: 13.5px;
+  }
+
+  /* VÍDEOS */
+  .videos {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .video-ph {
+    border-radius: 14px;
+  }
+
+  .video-ph .play {
+    width: 58px;
+    height: 58px;
+  }
+
+  /* DEPOIMENTO */
+  .quote {
+    padding: 29px 21px;
+    border-radius: 16px;
+  }
+
+  .quote::before {
+    left: 15px;
+    font-size: 80px;
+  }
+
+  .quote p {
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 21px 0 18px;
+  }
+
+  /* WHY */
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .why-item h3 {
+    font-size: 17px;
+  }
+
+  .why-item p {
+    font-size: 14px;
+  }
+
+  /* FAQ */
+  .faq {
+    width: 100%;
+  }
+
+  .faq-q {
+    font-size: 15px;
+    line-height: 1.45;
+    padding: 19px 38px 19px 0;
+  }
+
+  .faq-a p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* FORMULÁRIO */
+  .form-card {
+    width: 100%;
+    padding: 29px 19px;
+    border-radius: 17px;
+  }
+
+  .form-card h2 {
+    font-size: 27px;
+    line-height: 1.15;
+  }
+
+  .form-card > p {
+    font-size: 14px;
+    line-height: 1.55;
+    margin-bottom: 24px;
+  }
+
+  .two {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .field {
+    margin-bottom: 14px;
+  }
+
+  .field input,
+  .field select {
+    font-size: 16px; /* evita zoom automático no iPhone */
+    min-height: 48px;
+  }
+
+  .form-card .btn {
+    min-height: 50px;
+    line-height: 1.25;
+  }
+
+  .alt-cta {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .priv {
+    font-size: 10.5px;
+    line-height: 1.45;
+  }
+
+  /* FOOTER */
+  footer.site {
+    padding: 27px 0;
+  }
+
+  footer.site .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 11.5px;
+    line-height: 1.5;
+  }
+
+  /* WHATSAPP */
+  .wa-float {
+    width: 52px;
+    height: 52px;
+    right: 15px;
+    bottom: 15px;
+  }
+
+  .wa-float svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* CELULARES PEQUENOS */
+@media (max-width: 390px) {
+  .wrap {
+    width: calc(100% - 26px);
+  }
+
+  .nav-cta {
+    font-size: 10.5px;
+    padding: 8px 10px;
+  }
+
+  .logo {
+    font-size: 12.5px;
+  }
+
+  .logo img {
+    height: 19px;
+  }
+
+  .hero {
+    padding-top: 98px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero .sub {
+    font-size: 15px;
+  }
+
+  .badge {
+    font-size: 9.5px;
+  }
+
+  .mock-body {
+    padding: 14px 10px;
+  }
+
+  .msg .bub {
+    font-size: 11px;
+  }
+
+  .proofbar .wrap {
+    font-size: 9px;
+  }
+}
+
 </style>
 </head>
 <body>
